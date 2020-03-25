@@ -65,3 +65,6 @@ Theme: Daphne
 - rewritten
 - inserted : 
 -- description, developer, extra color for gamelist
+
+
+![Preview](https://raw.githubusercontent.com/zanac/es-theme-arcade-crt/master/preview.png)
